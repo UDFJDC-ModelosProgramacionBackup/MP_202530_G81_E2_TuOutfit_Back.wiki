@@ -5,7 +5,12 @@
 - Erik Joan Fernández Ríos  
 - Andres Leonel Peña  
 - Andrés Felipe Rondón Lara  
-- Dennis Camilo Villalobos Rodríguez  
+- Dennis Camilo Villalobos Rodríguez
+
+---
+
+## Nombre del líder del equipo:  
+**Kevin Daniel Agudelo Sotelo**  
 
 ---
 
