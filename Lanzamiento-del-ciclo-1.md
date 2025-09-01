@@ -44,9 +44,4 @@ Se exige a cada integrante cumplir adecuadamente con las labores que le sean enc
 ### 6. Cumplimiento de tiempos de entrega  
 Las tareas/trabajos se deben entregar dentro de los plazos establecidos, para que el grupo avance de manera ordenada.  
 
----
-
-## Nombre del líder del equipo:  
-**Kevin Daniel Agudelo Sotelo**
-
 
