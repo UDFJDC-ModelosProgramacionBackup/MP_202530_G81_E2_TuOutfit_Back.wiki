@@ -1,12 +1,8 @@
-# Entregable UML consolidado, glosario y preguntas
-
+# UML consolidado:
+![Modelo Consolidado](https://github.com/user-attachments/assets/d84afff9-f982-4b1c-848f-fd1073fd0298)
 ---
 
-## UML consolidado:
-
----
-
-## Glosario:
+# Glosario:
 
 | Elemento   | Descripción | Razón de la asociación |
 |------------|-------------|-------------------------|
@@ -21,7 +17,7 @@
 
 ---
 
-## Preguntas:
+# Preguntas:
 
 1. ¿El sistema debe permitir que los usuarios comenten y califiquen los outfits?  
    **Rta:** Sí, cada outfit puede tener varios comentarios y calificaciones.  
@@ -37,7 +33,7 @@
 
 ---
 
-## Pendientes:
+# Pendientes:
 
 - Confirmar si el usuario también puede guardar favoritos (no está en el modelo aún).  
 - Confirmar si un outfit o prenda tendrá más de una imagen de referencia.  
