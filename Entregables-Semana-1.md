@@ -1,12 +1,12 @@
 # 📑 Entregables del Proyecto
 
-## 1. Construcción individual del modelo conceptual
-[📄 Descargar PDF](https://github.com/user-attachments/files/22070672/Entregable.Construccion.individual.del.modelo.conceptual.pdf)
+## 1. Lanzamiento del ciclo 1
+[📄 Descargar PDF](https://github.com/user-attachments/files/22070673/Entregable.Lanzamiento.del.ciclo.1.pdf)
 
 ---
 
-## 2. Lanzamiento del ciclo 1
-[📄 Descargar PDF](https://github.com/user-attachments/files/22070673/Entregable.Lanzamiento.del.ciclo.1.pdf)
+## 2. Construcción individual del modelo conceptual
+[📄 Descargar PDF](https://github.com/user-attachments/files/22070672/Entregable.Construccion.individual.del.modelo.conceptual.pdf)
 
 ---
 
