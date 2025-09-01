@@ -11,8 +11,7 @@
 ![Modelo Andres](https://github.com/user-attachments/assets/d68741f3-83cd-43af-b904-381193331c7c)
 
 ## Modelo Dennis Camilo Villalobos Rodriguez
- 
-
+![Modelo Dennis](https://github.com/user-attachments/assets/70841a51-b6dd-423c-b3aa-20edf6db234f)
 
 
 
