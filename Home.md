@@ -1,4 +1,4 @@
-# 📘 Equipo 2
+# 📘 Índice - Equipo 2
 
 Bienvenido al índice de la Wiki del proyecto.  
 
