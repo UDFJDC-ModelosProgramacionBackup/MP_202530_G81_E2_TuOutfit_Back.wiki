@@ -1,4 +1,4 @@
-# 📘 Proyecto Equipo 2
+# 📘 Equipo 2
 
 Bienvenido a la Wiki del proyecto.  
 
