@@ -1,5 +1,3 @@
-# 📅 Semana 1
-
 Aquí se encuentran los entregables de la semana 1:
 
 1. [Lanzamiento del ciclo 1](Lanzamiento-del-ciclo-1)  
