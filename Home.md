@@ -1,1 +1,5 @@
-Welcome to the MP_202530_G81_E2_TuOutfit_Back wiki!
+# 📘 Equipo 2
+
+Bienvenido a la Wiki del proyecto.  
+
+👉 Ir a [Semana 1](Semana-1)
