@@ -1,1 +1,5 @@
-# Wiki Equipo 2
+# 📘 Proyecto Equipo 2
+
+Bienvenido a la Wiki del proyecto.  
+
+👉 Ir a [Semana 1](Semana-1)
