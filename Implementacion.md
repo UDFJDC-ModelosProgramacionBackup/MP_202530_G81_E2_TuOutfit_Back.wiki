@@ -9,6 +9,6 @@
 | Entidad Imagen | Erik Fernandez |
 | Entidad Comentario | Andrés Rondón|
 | Entidad Carrito | Andrés Rondón|
-| Entidad A | Andrés Leonel |
-| Entidad A | Andrés Leonel |
-| Entidad A | Andrés Leonel |
+| Entidad Ocasión | Andrés Leonel |
+| Entidad Color | Andrés Leonel |
+| Entidad Recomendación | Andrés Leonel |
