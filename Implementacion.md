@@ -1,14 +1,14 @@
-| Entidad  | Responsable de la implementacion |
+| Entidad  | Responsable de la implementación |
 |------------|-------------|
-| Entidad Outfit | Erik Fernandez |
-| Entidad Categoria | Erik Fernandez |
-| Entidad Imagen | Erik Fernandez |
+| Entidad Outfit | Erik Fernández |
+| Entidad Categoría | Erik Fernández |
+| Entidad Imagen | Erik Fernández |
 | Entidad Prenda | Kevin Agudelo|
 | Entidad Marca | Kevin Agudelo|
 | Entidad Tienda | Kevin Agudelo|
 | Entidad Usuario | Andrés Rondón|
 | Entidad Comentario | Andrés Rondón|
-| Entidad Carrito | Andrés Rondón|
+| Entidad ListaDeseos | Andrés Rondón|
 | Entidad Ocasión | Andrés Leonel |
 | Entidad Color | Andrés Leonel |
 | Entidad Recomendación | Andrés Leonel |
