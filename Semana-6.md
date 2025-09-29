@@ -1,0 +1,1 @@
+Aquí se encuentra la información de la semana 6:
