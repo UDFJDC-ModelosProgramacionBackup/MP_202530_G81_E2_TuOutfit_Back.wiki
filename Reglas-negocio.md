@@ -1,8 +1,6 @@
 | Entidad/Asociación  | Método | Regla | Responsable |
 |------------|-------------|------------|-------------|
 | Entidad Outfit  | Crear | Necesita una categoría y prenda para crear un outfit | Erik Fernández |
-| Entidad Outfit  | Crear | Necesita mínimo una prenda de tipo zapatos, prenda inferior, prenda superior para crear un outfit | Erik Fernández |
-| Entidad Outfit  | Crear | No se puede crear un outfit con las mismas prendas en el mismo conjunto | Erik Fernández |
 | | | | |
 | Entidad Categoría  | Eliminar | Si no existe ningún outfit en esta categoría | Erik Fernández |
 | | | | |
