@@ -7,9 +7,9 @@
 | Entidad Imagen  | Crear | Necesita un outfit, prenda y marca para crear la imagen | Erik Fernández |
 | Entidad Imagen  | Eliminar | Si no existe un outfit o prenda | Erik Fernández |
 | | | | |
-| Entidad Prenda | Crear | No se puede crear una prenda sin: *Un color *Una marca *Una categoría *Una imagen  | Kevin Agudelo |
-| Entidad Prenda | Actualizar | No se puede actualizar con o sin: *Un nombre vacio *Una marca inexistente *Una categoria inexistente *Sin imagen | Kevin Agudelo |
-| Entidad Prenda | Eliminar | No puede eliminar si: - Tiene imagenes asociadas - Si existe en varios outfits, debe notificarse antes de| Kevin Agudelo |
+| Entidad Prenda | Crear | No se puede crear una prenda sin: Un color, una marca, una categoría o una imagen  | Kevin Agudelo |
+| Entidad Prenda | Actualizar | No se puede actualizar con o sin: un nombre vacío, una marca inexistente, una categoría inexistente, sin imagen | Kevin Agudelo |
+| Entidad Prenda | Eliminar | No puede eliminar si: tiene imágenes asociadas, si existe en varios outfits, debe notificarse antes de| Kevin Agudelo |
 | | | | |
 | Entidad Marca  | Crear | No se puede crear una marca con un nombre duplicado, debe tener asociado al menos una tienda, debe tener una imagen (logo) | Kevin Agudelo |
 | Entidad Marca  | Actualizar | No se puede cambiar a: Un nombre ya existente, una imagen ya usada por otra marca, no puede quedar sin tiendas asociadas| Kevin Agudelo |
