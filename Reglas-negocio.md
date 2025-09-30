@@ -11,13 +11,13 @@
 | Entidad Prenda | Actualizar | No se puede actualizar con o sin: *Un nombre vacio *Una marca inexistente *Una categoria inexistente *Sin imagen | Kevin Agudelo |
 | Entidad Prenda | Eliminar | No puede eliminar si: - Tiene imagenes asociadas - Si existe en varios outfits, debe notificarse antes de| Kevin Agudelo |
 | | | | |
-| Entidad Marca  | Crear | Regla1 | Kevin Agudelo |
-| Entidad Marca  | Actualizar | Regla1 | Kevin Agudelo |
-| Entidad Marca  | Eliminar | Regla1 | Kevin Agudelo |
+| Entidad Marca  | Crear | No se puede crear una marca con un nombre duplicado, debe tener asociado al menos una tienda, debe tener una imagen (logo) | Kevin Agudelo |
+| Entidad Marca  | Actualizar | No se puede cambiar a: Un nombre ya existente, una imagen ya usada por otra marca, no puede quedar sin tiendas asociadas| Kevin Agudelo |
+| Entidad Marca  | Eliminar | No se puede eliminar si tiene: Prendas asociadas | Kevin Agudelo |
 | | | | |
-| Entidad Tienda | Crear | Regla1 | Kevin Agudelo |
-| Entidad Tienda | Actualizar | Regla1 | Kevin Agudelo |
-| Entidad Tienda | Eliminar | Regla1 | Kevin Agudelo |
+| Entidad Tienda | Crear | No se puede crear sin: - Un nombre propio - Asociación de marca - Una ubicación| Kevin Agudelo |
+| Entidad Tienda | Actualizar | No se puede actualizar si: - Nombre duplicado - No tiene marcas (debe tener al menos una) | Kevin Agudelo |
+| Entidad Tienda | Eliminar | Se puede eliminar una tienda sin problemas | Kevin Agudelo |
 | | | | |
 | Entidad Usuario  | Crear | Regla1 | Andrés Rondón |
 | Entidad Usuario  | Actualizar | Regla1 | Andrés Rondón |
