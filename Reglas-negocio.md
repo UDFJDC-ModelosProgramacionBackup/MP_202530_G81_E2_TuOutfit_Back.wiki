@@ -11,7 +11,7 @@
 | Entidad Prenda | Actualizar | No se puede actualizar con o sin: *Un nombre vacio *Una marca inexistente *Una categoria inexistente *Sin imagen | Kevin Agudelo |
 | Entidad Prenda | Eliminar | Regla1 | Kevin Agudelo |
 | | | | |
-| Para crear una prenda se necesita (Un color, una marca, una categoria, una imagen), para actualizar (ningun dato debe quedar vacio o nulo), para eliminarlo (si tiene imagenes deben eliminarse primero, si una prenda hace parte de un oufit, primero debe retirarse del outfit)
+| Para crear una prenda se necesita (Un color, una marca, una categoria, una imagen), para actualizar (ningun dato debe quedar vacio o nulo), para eliminarlo (si tiene imagenes deben eliminarse primero, si una prenda hace parte de un oufit, primero debe retirarse del outfit) |
 
 | Entidad Marca  | Crear | Regla1 | Kevin Agudelo |
 | Entidad Marca  | Actualizar | Regla1 | Kevin Agudelo |
