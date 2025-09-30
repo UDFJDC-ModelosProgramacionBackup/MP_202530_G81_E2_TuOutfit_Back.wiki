@@ -11,7 +11,6 @@
 | Entidad Prenda | Actualizar | No se puede actualizar con o sin: *Un nombre vacio *Una marca inexistente *Una categoria inexistente *Sin imagen | Kevin Agudelo |
 | Entidad Prenda | Eliminar | No puede eliminar si: - Tiene imagenes asociadas - Si existe en varios outfits, debe notificarse antes de| Kevin Agudelo |
 | | | | |
-
 | Entidad Marca  | Crear | Regla1 | Kevin Agudelo |
 | Entidad Marca  | Actualizar | Regla1 | Kevin Agudelo |
 | Entidad Marca  | Eliminar | Regla1 | Kevin Agudelo |
