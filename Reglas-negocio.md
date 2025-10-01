@@ -33,9 +33,9 @@
 | Entidad Ocasión | Actualizar | No se puede cambiar el nombre a uno ya existente| Andrés Leonel |
 | Entidad Ocasión | Eliminar | No se puede eliminar una ocasión si está asociada a un outfit| Andrés Leonel |
 | | | | |
-| Entidad Color | Crear | Regla1 | Andrés Leonel |
-| Entidad Color | Actualizar | Regla1 | Andrés Leonel |
-| Entidad Color | Eliminar | Regla1 | Andrés Leonel |
+| Entidad Color | Crear | No se puede crear un color sin nombre ni código de color| Andrés Leonel |
+| Entidad Color | Actualizar | No se puede actualizar el código a uno ya existente en otro color| Andrés Leonel |
+| Entidad Color | Eliminar | No se puede eliminar un color si está asociado a una prenda| Andrés Leonel |
 | | | | |
 | Entidad Recomendación | Crear | Regla1 | Andrés Leonel |
 | Entidad Recomendación | Actualizar | Regla1 | Andrés Leonel |
