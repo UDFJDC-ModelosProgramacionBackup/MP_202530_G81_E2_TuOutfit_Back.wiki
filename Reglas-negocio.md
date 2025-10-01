@@ -5,7 +5,7 @@
 | Entidad Categoría  | Eliminar | Si no existe ningún outfit en esta categoría | Erik Fernández |
 | | | | |
 | Entidad Imagen  | Crear | Necesita un outfit, prenda y marca para crear la imagen | Erik Fernández |
-| Entidad Imagen  | Eliminar | Si no existe un outfit y prenda | Erik Fernández |
+| Entidad Imagen  | Eliminar | Si no existe un outfit, prenda y marca | Erik Fernández |
 | | | | |
 | Entidad Prenda | Crear | No se puede crear una prenda sin: Un color, una marca, una categoría o una imagen  | Kevin Agudelo |
 | Entidad Prenda | Actualizar | No se puede actualizar con o sin: un nombre vacío, una marca inexistente, una categoría inexistente, sin imagen | Kevin Agudelo |
