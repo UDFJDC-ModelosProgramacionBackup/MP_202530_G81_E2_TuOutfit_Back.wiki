@@ -37,6 +37,6 @@
 | Entidad Color | Actualizar | No se puede actualizar el código a uno ya existente en otro color| Andrés Leonel |
 | Entidad Color | Eliminar | No se puede eliminar un color si está asociado a una prenda| Andrés Leonel |
 | | | | |
-| Entidad Recomendación | Crear | Regla1 | Andrés Leonel |
-| Entidad Recomendación | Actualizar | Regla1 | Andrés Leonel |
-| Entidad Recomendación | Eliminar | Regla1 | Andrés Leonel |
+| Entidad Recomendación | Crear | No se puede duplicar una recomendación con el mismo mensaje y usuario para el mismo outfit| Andrés Leonel |
+| Entidad Recomendación | Actualizar | No se puede cambiar el usuario asociado a la recomendación | Andrés Leonel |
+| Entidad Recomendación | Eliminar | Solo el usuario creador de la recomendación o un administrador puede eliminarla| Andrés Leonel |
