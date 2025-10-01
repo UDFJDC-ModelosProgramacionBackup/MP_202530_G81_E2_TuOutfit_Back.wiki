@@ -29,9 +29,9 @@
 | Entidad ListaDeseos | Actualizar | Si el usuario desea agregar o eliminar un outfit | Andrés Rondón |
 | Entidad ListaDeseos | Eliminar | Si se elimina el usuario asociado, también se eliminan su lista de deseos. | Andrés Rondón |
 | | | | |
-| Entidad Ocasión | Crear | Regla1 | Andrés Leonel |
-| Entidad Ocasión | Actualizar | Regla1 | Andrés Leonel |
-| Entidad Ocasión | Eliminar | Regla1 | Andrés Leonel |
+| Entidad Ocasión | Crear | No se puede crear una Ocasión sin nombre| Andrés Leonel |
+| Entidad Ocasión | Actualizar | No se puede cambiar el nombre a uno ya existente| Andrés Leonel |
+| Entidad Ocasión | Eliminar | No se puede eliminar una ocasión si está asociada a un outfit| Andrés Leonel |
 | | | | |
 | Entidad Color | Crear | Regla1 | Andrés Leonel |
 | Entidad Color | Actualizar | Regla1 | Andrés Leonel |
