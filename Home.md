@@ -12,5 +12,3 @@ Bienvenido al índice de la Wiki del proyecto.
 
 👉 Ir a [Semana 6](Semana-6)
 
-👉 Ir a [Semana 7](Semana-7)
-
