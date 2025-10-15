@@ -42,4 +42,4 @@ Consolidado:
 
 # **# Modelo UML 2.0 - Versión con Entidades**
 
-<img width="1288" height="1199" alt="ModeloQueModela" src="https://github.com/user-attachments/assets/df12667c-3083-41b1-b7de-1fc3b54aa5fa" /># UML 
+<img width="1264" height="1200" alt="ModeloUML" src="https://github.com/user-attachments/assets/1f5414d9-d94b-4445-8c0f-9827056e0943" />
