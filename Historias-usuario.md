@@ -1,9 +1,11 @@
 | ID  | Nombre | Resumen | Detalla | Revisa |
 |-------|-------|-------|-------|-------|
-| HU01 |  | Como usuario quiero ver los outfits más comentados o guardados por otros usuarios, para inspirarme en las tendencias actuales |  |  |
-| HU02 |  | Como usuario quiero ver la información completa de una prenda (marca, color, categoría) para conocer mas detalles antes de decidir si me gusta |  |  |
-| HU03 |  | Como usuario quiero leer los comentarios de las personas respecto a un outfit para determinar que tan bueno o malo es este |  |  |
-| HU04 |  | Como usuario quiero saber la ubicación de las tiendas para poder ir a mirar y tocar las prendas y los outfits personalmente |  |  |
+| HU01 | Ver outfits populares | Como usuario quiero ver los outfits más comentados o guardados por otros usuarios, para inspirarme en las tendencias actuales |  |  |
+
+| HU02 | Ver detalles de una prenda | Como usuario quiero ver la información completa de una prenda (marca, color, categoría) para conocer mas detalles antes de decidir si me gusta |  |  |
+
+| HU03 | Leer comentarios de un outfit | Como usuario quiero leer los comentarios de las personas respecto a un outfit para determinar que tan bueno o malo es este |  |  |
+| HU04 |  | Como usuario quiero saber la ubicación de las tiendas para poder ir a observar las prendas y los outfits personalmente |  |  |
 | HU05 |  | Como usuario quiero ver todas las prendas de un color especifico para combinar mi outfit con un estilo determinado |  |  |
 | HU06 |  | Como usuario quiero ver la lista de outfits recomendada para mí, para explorar nuevas combinaciones |  |  |
 | HU07 |  | Como usuario quiero escribir un comentario sobre un outfit, para compartir mi opinión con otros usuarios |  |  |
