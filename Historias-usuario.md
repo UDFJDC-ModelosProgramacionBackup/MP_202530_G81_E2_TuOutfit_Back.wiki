@@ -15,3 +15,4 @@
 | HU013 | Filtrar outfits por ocasión | Como usuario quiero ver outfit según la ocasión (por ejemplo: "boda", "oficina", "fiesta") para encontrar combinaciones adecuadas para cada evento | Andrés L |  |
 | HU014 | Ver precios de outfits | Como usuario quiero ver los precios estimados de los outfits para tener en cuenta cuanto dinero debo tener y poder comprarme el outfit | Erik |  |
 | HU015 | Registrarse en la plataforma | Como usuario quiero registrarme en la plataforma con mi nombre y correo electrónico para poder observar distintos outfits y guardarlos en mi lista de deseos | Andrés L |  |
+| HU016 |  |  | Andrés L |  |
