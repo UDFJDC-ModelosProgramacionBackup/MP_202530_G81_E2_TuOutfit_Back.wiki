@@ -9,6 +9,6 @@
 | HU07 | Explorar prendas por marca | Como usuario quiero explorar prendas de una marca especifica para encontrar opciones de mi marca favorita | Kevin Agudelo | Erik Fernández |
 | HU08 | Agregar outfit a la lista de deseos | Como usuario quiero agregar un outfit a mi lista de deseos para tenerlo guardado y acceder fácilmente después | Andrés Rondón | Andrés Leonel |
 | HU09 | Eliminar outfit de la lista de deseos | Como usuario quiero eliminar un outfit de mi lista de deseos para mantener mi lista actualizada con lo que realmente me gusta | Andrés Rondón | Andrés Leonel |
-| HU010 | Buscar prendas por categoría | Como usuario quiero buscar prendas dentro de una categoría (por ejemplo: "formal", "casual") para encontrar fácilmente lo que necesito para cada ocasión  | Kevin Agudelo | Erik Fernández |
+| HU010 | Buscar prendas por categoría | Como usuario quiero buscar prendas dentro de una categoría (por ejemplo: "formal", "casual") para encontrar fácilmente lo que necesito para cada ocasión  | Andrés Leonel | Andrés Rondón |
 | HU011 | Ver detalles del outfit | Como usuario quiero ver los detalles del outfit (prendas, precio estimado) para tener una idea mas clara de lo que quiero | Erik Fernández | Kevin Agudelo |
 | HU012 | Registrarse en la plataforma | Como usuario quiero registrarme en la plataforma con mi nombre y correo electrónico para poder observar distintos outfits y guardarlos en mi lista de deseos | Andrés Leonel | Andrés Rondón |
