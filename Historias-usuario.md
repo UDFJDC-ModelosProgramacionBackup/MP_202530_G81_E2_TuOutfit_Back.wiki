@@ -1,7 +1,7 @@
 | ID  | Nombre | Resumen | Detalla | Revisa |
 |-------|-------|-------|-------|-------|
-| HU01 | Ver outfits populares | Como usuario quiero ver los outfits más comentados o guardados por otros usuarios, para inspirarme en las tendencias actuales | Erik Fernández | Kevin Agudelo |
-| HU02 | Ver detalles de una prenda | Como usuario quiero ver la información completa de una prenda (marca, color, categoría) para conocer mas detalles antes de decidir si me gusta | Kevin Agudelo | Erik Fernández |
+| [HU01](HU-01) | Ver outfits populares | Como usuario quiero ver los outfits más comentados o guardados por otros usuarios, para inspirarme en las tendencias actuales | Erik Fernández | Kevin Agudelo |
+| [HU02](HU-02) | Ver detalles de una prenda | Como usuario quiero ver la información completa de una prenda (marca, color, categoría) para conocer mas detalles antes de decidir si me gusta | Kevin Agudelo | Erik Fernández |
 | HU03 | Leer comentarios de un outfit | Como usuario quiero leer los comentarios de las personas respecto a un outfit para determinar que tan bueno o malo es este | Andrés Leonel | Andrés Rondón |
 | HU04 | Ver ubicación de tiendas | Como usuario quiero saber la ubicación de las tiendas para poder ir a observar las prendas y los outfits personalmente | Kevin Agudelo | Erik Fernández |
 | HU05 | Filtrar detalles de un outfit | Como usuario quiero ver un outfit filtrado por categorías, colores, ocasión y rango de precios, además de visualizar imágenes de las prendas para encontrar fácilmente combinaciones que se adapten a mi estilo, presupuesto y necesidades  | Erik Fernández | Kevin Agudelo |
