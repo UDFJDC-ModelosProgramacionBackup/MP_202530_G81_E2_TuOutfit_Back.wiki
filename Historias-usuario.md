@@ -1,6 +1,6 @@
 | ID  | Nombre | Resumen | Detalla | Revisa |
 |-------|-------|-------|-------|-------|
-| HU01 |  | Como usuario quiero revisar cuales son los outfits mas populares para elegir los que mas me llamen la atención |  |  |
+| HU01 |  | Como usuario quiero ver los outfits más comentados o guardados por otros usuarios, para inspirarme en las tendencias actuales |  |  |
 | HU02 |  | Como usuario quiero ver la información completa de una prenda (marca, color, categoría) para conocer mas detalles antes de decidir si me gusta |  |  |
 | HU03 |  | Como usuario quiero leer los comentarios de las personas respecto a un outfit para determinar que tan bueno o malo es este |  |  |
 | HU04 |  | Como usuario quiero saber la ubicación de las tiendas para poder ir a mirar y tocar las prendas y los outfits personalmente |  |  |
@@ -13,5 +13,5 @@
 | HU011 |  | Como usuario quiero buscar prendas dentro de una categoría (por ejemplo: "formal", "casual") para encontrar fácilmente lo que necesito para cada ocasión  |  |  |
 | HU012 |  | Como usuario quiero ver la imagen del outfit para visualizar como lucen las prendas combinadas |  |  |
 | HU013 |  | Como usuario quiero ver outfit según la ocasión (por ejemplo: "boda", "oficina", "fiesta") para encontrar combinaciones adecuadas para cada evento |  |  |
-| HU014 |  | Como usuario quiero ver los outfits más comentados o guardados por otros usuarios, para inspirarme en las tendencias actuales |  |  |
+| HU014 |  | Como usuario quiero ver los precios estimados de los outfits para tener en cuenta cuanto dinero debo tener y poder comprarme el outfit |  |  |
 | HU015 |  | Como usuario quiero registrarme en la plataforma con mi nombre y correo electrónico para poder observar distintos outfits y guardarlos en mi lista de deseos |  |  |
