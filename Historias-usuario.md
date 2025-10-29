@@ -8,7 +8,7 @@
 | HU06 | Ver outfits recomendados | Como usuario quiero ver la lista de outfits recomendada para mí, para explorar nuevas combinaciones |  |  |
 | HU07 | Comentar un outfit | Como usuario quiero escribir un comentario sobre un outfit, para compartir mi opinión con otros usuarios |  |  |
 | HU08 | Explorar prendas por marca | Como usuario quiero explorar prendas de una marca especifica para encontrar opciones de mi marca favorita |  |  |
-| HU09 | Agregar outfit a la lista de deseos | Como usuario quiero agregar agregar un outfit a mi lista de deseos para tenerlo guardado y acceder fácilmente después |  |  |
+| HU09 | Agregar outfit a la lista de deseos | Como usuario quiero agregar un outfit a mi lista de deseos para tenerlo guardado y acceder fácilmente después |  |  |
 | HU010 | Eliminar outfit de la lista de deseos | Como usuario quiero eliminar un outfit de mi lista de deseos para mantener mi lista actualizada con lo que realmente me gusta |  |  |
 | HU011 | Buscar prendas por categoría | Como usuario quiero buscar prendas dentro de una categoría (por ejemplo: "formal", "casual") para encontrar fácilmente lo que necesito para cada ocasión  |  |  |
 | HU012 | Ver imagen del outfit | Como usuario quiero ver la imagen del outfit para visualizar como lucen las prendas combinadas |  |  |
