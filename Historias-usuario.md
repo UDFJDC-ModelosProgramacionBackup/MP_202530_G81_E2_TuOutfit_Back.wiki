@@ -10,7 +10,6 @@
 | HU09 | Agregar outfit a la lista de deseos | Como usuario quiero agregar un outfit a mi lista de deseos para tenerlo guardado y acceder fácilmente después | Andrés Rondón | Andrés Leonel |
 | HU010 | Eliminar outfit de la lista de deseos | Como usuario quiero eliminar un outfit de mi lista de deseos para mantener mi lista actualizada con lo que realmente me gusta | Andrés Rondón | Andrés Leonel |
 | HU011 | Buscar prendas por categoría | Como usuario quiero buscar prendas dentro de una categoría (por ejemplo: "formal", "casual") para encontrar fácilmente lo que necesito para cada ocasión  | Kevin Agudelo | Erik Fernández |
-| HU012 | Ver imagen del outfit | Como usuario quiero ver la imagen del outfit para visualizar como lucen las prendas combinadas | Erik Fernández | Kevin Agudelo |
+| HU012 | Ver detalles del outfit | Como usuario quiero ver los detalles del outfit (prendas, precio estimado) para tener una idea mas clara de lo que quiero | Erik Fernández | Kevin Agudelo |
 | HU013 | Filtrar outfits por ocasión | Como usuario quiero ver outfit según la ocasión (por ejemplo: "boda", "oficina", "fiesta") para encontrar combinaciones adecuadas para cada evento | Andrés Leonel | Andrés Rondón |
-| HU014 | Ver precios de outfits | Como usuario quiero ver los precios estimados de los outfits para tener en cuenta cuanto dinero debo tener y poder comprarme el outfit | Erik Fernández | Kevin Agudelo |
 | HU015 | Registrarse en la plataforma | Como usuario quiero registrarme en la plataforma con mi nombre y correo electrónico para poder observar distintos outfits y guardarlos en mi lista de deseos | Andrés Leonel | Andrés Rondón |
