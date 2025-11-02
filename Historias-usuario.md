@@ -11,4 +11,4 @@
 | [HU09](HU-09) | Eliminar outfit de la lista de deseos | Como usuario quiero eliminar un outfit de mi lista de deseos para mantener mi lista actualizada con lo que realmente me gusta | Andrés Rondón | Andrés Leonel |
 | [HU010](HU-010) | Buscar prendas por categoría | Como usuario quiero buscar prendas dentro de una categoría (por ejemplo: "formal", "casual") para encontrar fácilmente lo que necesito para cada ocasión  | Andrés Leonel | Andrés Rondón |
 | [HU011](HU-011) | Ver detalles del outfit | Como usuario quiero ver los detalles del outfit (prendas, precio estimado) para tener una idea mas clara de lo que quiero | Erik Fernández | Kevin Agudelo |
-| [HU012](HU-012) | Recibir notificaciones de descuentos | Como usuario quiero recibir notificaciones cuando las prendas de mis outfits guardados tengan descuentos o promociones, para aprovechar ofertas y comprar en el mejor momento | Andrés Leonel | Andrés Rondón |
+| [HU012](HU-012) | Ver outfits similares | Como usuario quiero ver outfits similares al que estoy observando para explorar mas opciones que se parezcan en estilo o categoría | Andrés Leonel | Andrés Rondón |
