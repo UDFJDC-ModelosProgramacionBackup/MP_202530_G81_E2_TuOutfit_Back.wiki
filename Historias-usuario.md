@@ -5,7 +5,7 @@
 | [HU03](HU-03) | Leer comentarios de un outfit | Como usuario quiero leer los comentarios de las personas respecto a un outfit para determinar que tan bueno o malo es este | Andrés Leonel | Andrés Rondón |
 | [HU04](HU-04) | Ver ubicación de tiendas | Como usuario quiero saber la ubicación de las tiendas para poder ir a observar las prendas y los outfits personalmente | Kevin Agudelo | Erik Fernández |
 | [HU05](HU-05) | Filtrar detalles de un outfit | Como usuario quiero ver un outfit filtrado por categorías, colores, ocasión y rango de precios, además de visualizar imágenes de las prendas para encontrar fácilmente combinaciones que se adapten a mi estilo, presupuesto y necesidades  | Erik Fernández | Kevin Agudelo |
-| [HU06](HU-06) | Comentar un outfit | Como usuario quiero escribir un comentario sobre un outfit, para compartir mi opinión con otros usuarios | Andrés Rondón | Andrés Leonel |
+| [HU06](HU-06) | Comentar y calificar un outfit | Como usuario quiero escribir un comentario sobre un outfit, además de agregar una calificación, para compartir mi opinión con otros usuarios | Andrés Rondón | Andrés Leonel |
 | [HU07](HU-07) | Explorar prendas por marca | Como usuario quiero explorar prendas de una marca especifica para encontrar opciones de mi marca favorita | Kevin Agudelo | Erik Fernández |
 | [HU08](HU-08) | Agregar outfit a la lista de deseos | Como usuario quiero agregar un outfit a mi lista de deseos para tenerlo guardado y acceder fácilmente después | Andrés Rondón | Andrés Leonel |
 | [HU09](HU-09) | Eliminar outfit de la lista de deseos | Como usuario quiero eliminar un outfit de mi lista de deseos para mantener mi lista actualizada con lo que realmente me gusta | Andrés Rondón | Andrés Leonel |
